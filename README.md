@@ -21,8 +21,7 @@ Hi all! I made a small free overlay that sits on top of the game and uses the pu
 • **Overlay controls** – opacity, always on top, show/hide with a hotkey, click-through, remembers its window position and size, and gives focus back to the game after you click it
 • **Auto-update** – it checks for a new version on start and always asks before installing
 
-Safe? It only reads the clipboard (your Ctrl+C), the game's log file and the game's public web API. It doesn't touch, inject into or automate the game. It's an unofficial fan tool, not made or endorsed by the developers.
-
+Safe? It reads the clipboard (your Ctrl+C), the game's log file and, for the Filters tab, your loot filter data in the game's save folder (read-only). It never writes to, injects into or automates the game. Over the network it talks to the public Broken Oath API and to my small service for the build copy counter, shared filters (Discord login) and bug reports you send yourself. It's an unofficial fan tool, not made or endorsed by the developers.
 Download: https://github.com/mlukympoe/bo-overlay-releases/releases
 Windows may show a SmartScreen warning because the installer isn't code-signed (More info → Run anyway).
 
